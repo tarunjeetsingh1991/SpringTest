@@ -13,7 +13,7 @@ public class StudentService
 				new StudentModel(1,"Tarunjeet","Computer Engineer",99.99),
 				new StudentModel(2,"Gurchintan","Architect",92.40),
 				new StudentModel(3,"Japneet","Psychology",93.48),
-				new StudentModel(4,"Inderjit","Gurbani",94.50)
+				new StudentModel(4,"Inderjit","English",94.50)
 			));
 	
 	public List<StudentModel> getAllStudents()
